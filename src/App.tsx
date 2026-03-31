@@ -31,24 +31,21 @@ const steps = [
 ];
 
 function App() {
-  const { currentStep, slideDirection } = useDiagnosticoStore();
+  const { currentStep } = useDiagnosticoStore();
 
   const stepVariants = {
-    enter: (direction: number) => ({
-      x: direction > 0 ? 80 : -80,
+    enter: {
+      x: 0,
       opacity: 0,
-      scale: 0.97,
-    }),
+    },
     center: {
       x: 0,
       opacity: 1,
-      scale: 1,
     },
-    exit: (direction: number) => ({
-      x: direction > 0 ? -80 : 80,
+    exit: {
+      x: 0,
       opacity: 0,
-      scale: 0.97,
-    }),
+    },
   };
 
   const isFinalStep = currentStep === steps.length - 1;
@@ -73,18 +70,15 @@ function App() {
         )}
 
         <div className="flex flex-1 items-center justify-center">
-          <AnimatePresence mode="wait" initial={false} custom={slideDirection}>
+          <AnimatePresence mode="sync" initial={false}>
             <motion.div
               key={currentStep}
-              custom={slideDirection}
               variants={stepVariants}
               initial="enter"
               animate="center"
               exit="exit"
               transition={{
-                x: { type: 'spring', stiffness: 300, damping: 30 },
-                opacity: { duration: 0.2 },
-                scale: { duration: 0.2 },
+                opacity: { duration: 0.18, ease: 'easeOut' },
               }}
               className="w-full"
             >

@@ -7,14 +7,14 @@ const followUpOptions = [
   'Planilha / controle manual',
   'WhatsApp sem processo definido',
   'CRM estruturado',
-  'Nao fazemos follow-up',
+  'Não fazemos follow-up',
 ];
 
 const clientSourceOptions = [
-  'Indicacao',
+  'Indicação',
   'Instagram / Redes Sociais',
-  'Prospecao ativa',
-  'Google / Trafego pago',
+  'Prospecção ativa',
+  'Google / Tráfego pago',
   'Outros',
 ];
 
@@ -27,13 +27,13 @@ export const StepAttempt = () => {
   const toggleSource = (value: string) => {
     setError('');
     setSources((current) =>
-      current.includes(value) ? current.filter((item) => item !== value) : [...current, value]
+      current.includes(value) ? current.filter((item) => item !== value) : [...current, value],
     );
   };
 
   const handleNext = () => {
     if (!followUp || sources.length === 0) {
-      setError('Selecione uma opcao em cada pergunta para continuar.');
+      setError('Selecione uma opção em cada pergunta para continuar.');
       return;
     }
 
@@ -74,9 +74,9 @@ export const StepAttempt = () => {
 
         <section>
           <h3 className="mb-2 text-xl font-display font-semibold text-white">
-            Pergunta B - Como sao gerados os seus clientes hoje?
+            Pergunta B - Como os seus clientes são gerados hoje?
           </h3>
-          <p className="mb-5 text-sm text-text-muted">Selecione todas as opcoes que se aplicam.</p>
+          <p className="mb-5 text-sm text-text-muted">Selecione todas as opções que se aplicam.</p>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             {clientSourceOptions.map((option) => (
               <Card key={option} selected={sources.includes(option)} onClick={() => toggleSource(option)}>
@@ -94,7 +94,7 @@ export const StepAttempt = () => {
           Voltar
         </Button>
         <Button type="button" onClick={handleNext} className="flex-1">
-          Proximo
+          Próximo
         </Button>
       </div>
     </div>

@@ -32,7 +32,7 @@ export const StepName = () => {
     <div className="mx-auto w-full max-w-2xl rounded-[2rem] border border-white/10 bg-white/[0.035] p-5 backdrop-blur-xl sm:p-8">
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 1</div>
-        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual e o seu nome?</h2>
+        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual é o seu nome?</h2>
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
@@ -43,7 +43,7 @@ export const StepName = () => {
             Voltar
           </Button>
           <Button type="submit" className="flex-1">
-            Proximo
+            Próximo
           </Button>
         </div>
       </form>

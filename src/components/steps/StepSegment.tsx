@@ -4,11 +4,11 @@ import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 
 const options = [
-  { id: '1', label: 'B2B / Servicos empresariais' },
+  { id: '1', label: 'B2B / Serviços empresariais' },
   { id: '2', label: 'Varejo / E-commerce' },
-  { id: '3', label: 'Saude / Bem-estar' },
-  { id: '4', label: 'Construcao / Imoveis' },
-  { id: '5', label: 'Educacao / Infoprodutos' },
+  { id: '3', label: 'Saúde / Bem-estar' },
+  { id: '4', label: 'Construção / Imóveis' },
+  { id: '5', label: 'Educação / Infoprodutos' },
   { id: '6', label: 'Outros' },
 ];
 
@@ -30,7 +30,7 @@ export const StepSegment = () => {
     <div className="mx-auto w-full max-w-4xl rounded-[2rem] border border-white/10 bg-white/[0.035] p-5 backdrop-blur-xl sm:p-8">
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 5</div>
-        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual e o segmento do seu negocio?</h2>
+        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual é o segmento do seu negócio?</h2>
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -55,7 +55,7 @@ export const StepSegment = () => {
           Voltar
         </Button>
         <Button type="button" onClick={handleNext} className="flex-1">
-          Proximo
+          Próximo
         </Button>
       </div>
     </div>

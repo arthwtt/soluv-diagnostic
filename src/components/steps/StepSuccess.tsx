@@ -24,7 +24,7 @@ export const StepSuccess = () => {
           transition={{ delay: 0.2 }}
           className="mb-4 text-3xl font-display font-bold text-white"
         >
-          Diagnostico recebido com sucesso
+          Diagnóstico recebido com sucesso
         </motion.h2>
 
         <motion.p
@@ -43,7 +43,7 @@ export const StepSuccess = () => {
           className="mx-auto w-full max-w-md border-t border-white/10 pt-6"
         >
           <p className="mb-6 text-sm text-text-muted">
-            Enquanto isso, acompanhe a Soluv.IA no Instagram para conteudos sobre IA aplicada a vendas.
+            Enquanto isso, acompanhe a Soluv.IA no Instagram para conteúdos sobre IA aplicada a vendas.
           </p>
 
           <a href="https://instagram.com/soluv_ia" target="_blank" rel="noopener noreferrer" className="block w-full">

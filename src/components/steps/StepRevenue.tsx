@@ -4,7 +4,7 @@ import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 
 const options = [
-  { id: '1', label: 'Ate R$ 10 mil' },
+  { id: '1', label: 'Até R$ 10 mil' },
   { id: '2', label: 'R$ 10 mil a R$ 30 mil' },
   { id: '3', label: 'R$ 30 mil a R$ 50 mil' },
   { id: '4', label: 'R$ 50 mil a R$ 100 mil' },
@@ -19,7 +19,7 @@ export const StepRevenue = () => {
 
   const handleNext = () => {
     if (!selected) {
-      setError('Selecione uma opcao antes de prosseguir.');
+      setError('Selecione uma opção antes de prosseguir.');
       return;
     }
     setFormData({ faturamento: selected });
@@ -31,7 +31,7 @@ export const StepRevenue = () => {
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 4</div>
         <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">
-          Qual e o faturamento mensal atual da sua empresa?
+          Qual é o faturamento mensal atual da sua empresa?
         </h2>
       </div>
 
@@ -57,7 +57,7 @@ export const StepRevenue = () => {
           Voltar
         </Button>
         <Button type="button" onClick={handleNext} className="flex-1">
-          Proximo
+          Próximo
         </Button>
       </div>
     </div>

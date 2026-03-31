@@ -6,10 +6,10 @@ import { Button } from '../ui/Button';
 const options = [
   { id: '1', label: 'Quero aumentar minhas vendas rapidamente' },
   { id: '2', label: 'Tenho curiosidade sobre IA aplicada ao comercial' },
-  { id: '3', label: 'Meu time comercial nao esta performando' },
+  { id: '3', label: 'Meu time comercial não está performando' },
   { id: '4', label: 'Perdi vendas por falta de follow-up' },
-  { id: '5', label: 'Nao tenho tempo para gerenciar o time' },
-  { id: '6', label: 'Recebi indicacao da Soluv.IA' },
+  { id: '5', label: 'Não tenho tempo para gerenciar o time' },
+  { id: '6', label: 'Recebi indicação da Soluv.IA' },
 ];
 
 export const StepReason = () => {
@@ -68,9 +68,9 @@ export const StepReason = () => {
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 8</div>
         <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">
-          Por que voce decidiu buscar a Soluv.IA agora?
+          Por que você decidiu buscar a Soluv.IA agora?
         </h2>
-        <p className="mt-2 text-sm text-text-muted">Selecione todos que se aplicam.</p>
+        <p className="mt-2 text-sm text-text-muted">Selecione todos os motivos que se aplicam.</p>
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -88,7 +88,7 @@ export const StepReason = () => {
           Voltar
         </Button>
         <Button type="button" onClick={handleNext} isLoading={isSubmitting} variant="primary" className="flex-1">
-          Enviar meu diagnostico
+          Enviar meu diagnóstico
         </Button>
       </div>
     </div>

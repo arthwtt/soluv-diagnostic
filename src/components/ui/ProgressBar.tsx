@@ -12,7 +12,7 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({ currentStep, totalStep
   return (
     <div className="w-full">
       <div className="mb-2 flex items-center justify-between text-[0.68rem] uppercase tracking-[0.24em] text-text-muted">
-        <span>Progresso do diagnostico</span>
+        <span>Progresso do diagnóstico</span>
         <span>{percentage.toFixed(0)}%</span>
       </div>
       <div className="h-2 w-full overflow-hidden rounded-full border border-white/8 bg-white/[0.06]">

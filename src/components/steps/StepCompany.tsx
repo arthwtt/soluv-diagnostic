@@ -6,7 +6,7 @@ import { Button, cn } from '../ui/Button';
 import { Input } from '../ui/Input';
 
 const schema = z.object({
-  empresa: z.string().min(2, 'O nome da empresa e obrigatorio.'),
+  empresa: z.string().min(2, 'O nome da empresa é obrigatório.'),
   gargalo: z.string().min(10, 'Descreva um pouco mais sobre o gargalo.'),
 });
 
@@ -37,7 +37,7 @@ export const StepCompany = () => {
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 3</div>
         <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">
-          Qual e a sua empresa e qual o maior gargalo comercial hoje?
+          Qual é a sua empresa e qual é o maior gargalo comercial hoje?
         </h2>
       </div>
 
@@ -59,7 +59,7 @@ export const StepCompany = () => {
               errors.gargalo && 'border-red-accent focus:border-red-accent focus:ring-red-accent/30'
             )}
             maxLength={300}
-            placeholder="Ex.: Perdemos leads por falta de follow-up rapido e pouca previsibilidade."
+            placeholder="Ex.: Perdemos leads por falta de follow-up rápido e pouca previsibilidade."
             {...register('gargalo')}
           />
           <div className="mt-1 flex justify-between">
@@ -73,7 +73,7 @@ export const StepCompany = () => {
             Voltar
           </Button>
           <Button type="submit" className="flex-1">
-            Proximo
+            Próximo
           </Button>
         </div>
       </form>

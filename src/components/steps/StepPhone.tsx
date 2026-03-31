@@ -6,7 +6,7 @@ import { Button } from '../ui/Button';
 import { PhoneInput } from '../ui/PhoneInput';
 
 const schema = z.object({
-  whatsapp: z.string().min(14, 'Insira um numero valido com DDD. Ex.: (11) 99999-9999'),
+  whatsapp: z.string().min(14, 'Insira um número válido com DDD. Ex.: (11) 99999-9999'),
 });
 
 type FormValues = z.infer<typeof schema>;
@@ -32,7 +32,7 @@ export const StepPhone = () => {
     <div className="mx-auto w-full max-w-2xl rounded-[2rem] border border-white/10 bg-white/[0.035] p-5 backdrop-blur-xl sm:p-8">
       <div className="mb-8 text-center">
         <div className="mb-3 text-[0.72rem] uppercase tracking-[0.3em] text-text-muted">Pergunta 2</div>
-        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual e o seu WhatsApp com DDD?</h2>
+        <h2 className="text-2xl font-display font-semibold text-white sm:text-3xl">Qual é o seu WhatsApp com DDD?</h2>
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
@@ -49,7 +49,7 @@ export const StepPhone = () => {
             Voltar
           </Button>
           <Button type="submit" className="flex-1">
-            Proximo
+            Próximo
           </Button>
         </div>
       </form>

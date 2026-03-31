@@ -4,7 +4,7 @@ import { Card } from '../ui/Card';
 import { Button } from '../ui/Button';
 
 const options = [
-  { id: '1', label: 'So eu mesmo' },
+  { id: '1', label: 'Só eu mesmo' },
   { id: '2', label: '2 a 5 pessoas' },
   { id: '3', label: '6 a 15 pessoas' },
   { id: '4', label: 'Mais de 15 pessoas' },
@@ -55,7 +55,7 @@ export const StepTeam = () => {
           Voltar
         </Button>
         <Button type="button" onClick={handleNext} className="flex-1">
-          Proximo
+          Próximo
         </Button>
       </div>
     </div>
